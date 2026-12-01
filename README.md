@@ -1,4 +1,4 @@
-# TaskFlow
+# TaskFlow [LAST UPDATE 1 dec 2026]
 
 Small task management API with projects, tasks, Redis caching, and background notifications.
 
